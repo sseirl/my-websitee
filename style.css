@@ -2,14 +2,14 @@ body {
   font-family: Arial, sans-serif;
   text-align: center;
   background: linear-gradient(to right, #fcff63, #f8f0a6);
-  color: white;
+  color: rgb(75, 6, 6);
   margin-top: 50px;
 }
 
 button {
   font-size: 20px;
   padding: 10px 20px;
-  background-color: #ff4081;
+  background-color: #971191;
   color: white;
   border: none;
   border-radius: 8px;
@@ -17,6 +17,6 @@ button {
 }
 
 button:hover {
-  background-color: #f50057;
+  background-color: #3a1f85;
 }
 
